@@ -1,0 +1,47 @@
+# 🎨 Interactive Prototype Creation
+
+## 📌 Project Overview
+
+This project focuses on transforming low-fidelity wireframes into an interactive prototype that simulates real-world mobile application interactions. The prototype enables users to experience navigation, screen transitions, and overall usability before the application is developed.
+
+## 🎯 Objectives
+
+* Convert wireframes into a fully clickable interactive prototype.
+* Create smooth navigation between application screens.
+* Add animations and transitions to improve the user experience.
+* Conduct basic user testing to evaluate usability.
+* Gather feedback and refine the prototype based on user insights.
+
+## ✨ Key Features
+
+* Converted low-fidelity wireframes into an interactive prototype using **Figma**.
+* Implemented clickable navigation between application screens.
+* Added animations and transition effects for a realistic user experience.
+* Performed quick usability testing with sample users.
+* Collected user feedback and improved the prototype accordingly.
+
+## 🛠️ Tools Used
+
+* Figma
+* InVision (Optional)
+* Git & GitHub
+
+## 📂 Deliverables
+
+* Interactive Clickable Prototype
+* Navigation Flow Design
+* Animation & Transition Effects
+* User Testing Report
+* Feedback & Design Improvements
+
+## 📖 Learning Outcomes
+
+* Learned how to create interactive UI prototypes.
+* Improved understanding of user interaction and navigation design.
+* Gained practical experience with Figma prototyping features.
+* Developed skills in usability testing and feedback analysis.
+* Enhanced ability to refine designs through an iterative design process.
+
+## 🚀 Expected Outcome
+
+Successfully developed an interactive prototype that demonstrates realistic application workflows, intuitive navigation, and user-friendly interactions. The project provides valuable experience in presenting, testing, and refining UI/UX designs before the development phase.
